@@ -1,0 +1,20 @@
+# Anime Review Bombing: Finding Fair Scores with SQL
+
+INFO 3401 Portfolio Project 2, Brody Kretz.
+
+## Question
+
+Among the 500 most popular anime on AniList, which ones show signs of review bombing, and how much would their scores and rankings change if the suspicious votes were removed?
+
+## Data
+
+AniList's public API reports how many users gave each anime each score from 10 to 100. Honest low ratings tail off toward the bottom of the scale, so an anime with far more votes at the lowest score than at the second-lowest is a candidate for review bombing.
+
+## Method
+
+1. Collect the 500 most popular anime and their vote counts per score.
+2. Load them into a SQLite database.
+3. Use SQL to flag likely review bombing, recompute a fair score without the excess lowest-score votes, and rank every anime before and after.
+4. Summarize the results in an Excel Table and Pivot Table.
+
+The data only shows vote counts, not individual voters, so the fair score is an estimate.
