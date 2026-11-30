@@ -91,7 +91,7 @@ def build_workbook(database_path, workbook_path):
 
     rankings_sheet = add_table_sheet(
         workbook, "Rankings", "Rankings", RANKINGS_HEADERS, rankings,
-        [15, 13, 16, 52, 16, 11, 13, 13, 12, 14, 10, 12],
+        [15, 13, 16, 52, 16, 11, 13, 14, 12, 14, 10, 12],
     )
     last_row = len(rankings) + 1
     # Green up arrow for 1 or more places gained, yellow for no change, red down for places lost.
