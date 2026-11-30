@@ -18,3 +18,21 @@ AniList's public API reports how many users gave each anime each score from 10 t
 4. Summarize the results in an Excel Table and Pivot Table.
 
 The data only shows vote counts, not individual voters, so the fair score is an estimate.
+
+## Files
+
+- `collect.py` pulls the 500 most popular anime from the AniList API.
+- `sql/01_schema.sql` creates the six tables.
+- `load.py` builds `data/anime.db` from the collected data.
+- `data/anime.db` is the SQLite database as collected on November 30, 2026.
+
+## Tables
+
+| Table | One row per | Rows |
+|---|---|---|
+| `anime` | anime | 500 |
+| `score_votes` | anime and score (10 to 100) | 5,000 |
+| `genres` | genre | 18 |
+| `anime_genres` | anime and genre | 1,960 |
+| `studios` | studio | 107 |
+| `anime_studios` | anime and main studio | 532 |
