@@ -21,9 +21,9 @@ The data only shows vote counts, not individual voters, so the fair score is an 
 
 ## Files
 
-- `collect.py` pulls the 500 most popular anime from the AniList API.
+- `pipeline/collect.py` pulls the 500 most popular anime from the AniList API.
 - `sql/01_schema.sql` creates the six tables.
-- `load.py` builds `data/anime.db` from the collected data.
+- `pipeline/load.py` builds `data/anime.db` from the collected data.
 - `data/anime.db` is the SQLite database as collected on November 30, 2026.
 
 ## Tables
