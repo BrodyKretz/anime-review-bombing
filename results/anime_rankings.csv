@@ -1,0 +1,501 @@
+fair_rank,title,original_score,status,fair_score,original_rank,rank_change
+1,"Frieren: Beyond Journey’s End",91.7,"Review bombed",91.97,1,0
+2,"Re:ZERO -Starting Life in Another World- Season 4",91.02,"Review bombed",91.34,2,0
+3,"Fullmetal Alchemist: Brotherhood",90.81,"Review bombed",91.23,4,1
+4,"Chainsaw Man – The Movie: Reze Arc",90.93,"Review bombed",91.15,3,-1
+5,"Attack on Titan Season 3 Part 2",90.71,"Review bombed",90.88,5,0
+6,"Fruits Basket The Final Season",90.37,Normal,90.37,6,0
+7,"Hunter x Hunter (2011)",90.06,"Review bombed",90.26,7,0
+8,Steins;Gate,89.96,Normal,89.96,8,0
+9,"Kaguya-sama: Love is War -Ultra Romantic-",89.75,"Review bombed",89.93,9,0
+10,"BLEACH: Thousand-Year Blood War",89.55,"Review bombed",89.87,11,1
+11,"The Apothecary Diaries Season 2",89.55,"Review bombed",89.8,10,-1
+12,"Vinland Saga Season 2",89.05,Normal,89.05,12,0
+13,"Frieren: Beyond Journey’s End Season 2",88.78,"Review bombed",88.98,14,1
+14,"The Apothecary Diaries",88.77,"Review bombed",88.95,15,1
+15,Monster,88.87,Normal,88.87,13,-2
+16,"A Silent Voice",88.71,Normal,88.71,16,0
+17,"Vinland Saga",88.48,"Review bombed",88.62,18,1
+18,"Mob Psycho 100 II",88.47,"Review bombed",88.6,20,2
+19,"Monogatari Series Second Season",88.49,Normal,88.49,17,-2
+20,"Attack on Titan Final Season THE FINAL CHAPTERS Special 2",88.48,Normal,88.48,19,-1
+21,"ONE PIECE",88.43,Normal,88.43,21,0
+22,"Attack on Titan Final Season THE FINAL CHAPTERS Special 1",88.39,Normal,88.39,22,0
+23,"Clannad: After Story",88.38,Normal,88.38,23,0
+24,"My Hero Academia FINAL SEASON",88.38,Normal,88.38,24,0
+25,"Mob Psycho 100 III",88.2,"Review bombed",88.3,26,1
+26,"HAIKYU!! 3rd Season",88.15,"Review bombed",88.26,27,1
+27,"Attack on Titan Final Season",88.23,Normal,88.23,25,-2
+28,"Kizumonogatari Part 3: Reiketsu",88.14,Normal,88.14,28,0
+29,"Code Geass: Lelouch of the Rebellion R2",88.08,Normal,88.08,29,0
+30,"Violet Evergarden: the Movie",88.08,Normal,88.08,30,0
+31,"BOCCHI THE ROCK!",87.84,"Review bombed",88.0,33,2
+32,"Kaguya-sama: Love is War -The First Kiss That Never Ends-",87.98,Normal,87.98,31,-1
+33,"Attack on Titan Final Season Part 2",87.92,Normal,87.92,32,-1
+34,"Hajime no Ippo: The Fighting!",87.65,"Review bombed",87.81,36,2
+35,"86 EIGHTY-SIX Part 2",87.8,Normal,87.8,34,-1
+36,"JUJUTSU KAISEN Season 2",87.57,"Review bombed",87.73,38,2
+37,"Mushoku Tensei: Jobless Reincarnation Season 3",87.3,"Review bombed",87.66,39,2
+38,"Demon Slayer: Kimetsu no Yaiba Infinity Castle",87.65,Normal,87.65,35,-3
+39,"Takopi's Original Sin",87.63,Normal,87.63,37,-2
+40,"BLEACH: Thousand-Year Blood War - The Separation",87.3,"Review bombed",87.45,40,0
+41,"Link Click",87.16,Normal,87.16,41,0
+42,"Attack on Titan Season 3",87.06,Normal,87.06,42,0
+43,"JUJUTSU KAISEN Season 3: The Culling Game Part 1",87.02,Normal,87.02,43,0
+44,"HAIKYU!! 2nd Season",86.89,"Review bombed",86.99,46,2
+45,"Cowboy Bebop",86.91,Normal,86.91,44,-1
+46,"Demon Slayer: Kimetsu no Yaiba Entertainment District Arc",86.9,Normal,86.9,45,-1
+47,"Spirited Away",86.89,Normal,86.89,47,0
+48,"Cyberpunk: Edgerunners",86.68,Normal,86.68,48,0
+49,"Your Name.",86.66,Normal,86.66,49,0
+50,"Fruits Basket Season 2",86.65,Normal,86.65,50,0
+51,"Neon Genesis Evangelion: The End of Evangelion",86.62,Normal,86.62,51,0
+52,"HAIKYU!! TO THE TOP Part 2",86.47,"Review bombed",86.58,56,4
+53,"Attack on Titan",86.52,Normal,86.52,52,-1
+54,"Witch Hat Atelier",86.27,"Review bombed",86.51,60,6
+55,"Kaguya-sama: Love is War?",86.5,Normal,86.5,53,-2
+56,"Made in Abyss: Dawn of the Deep Soul",86.5,Normal,86.5,54,-2
+57,"The Disappearance of Haruhi Suzumiya",86.49,Normal,86.49,55,-2
+58,NANA,86.43,Normal,86.43,57,-1
+59,"Made in Abyss: The Golden City of the Scorching Sun",86.4,Normal,86.4,58,-1
+60,"Violet Evergarden",86.36,Normal,86.36,59,-1
+61,ODDTAXI,86.23,Normal,86.23,61,0
+62,"Attack on Titan Season 2",86.14,Normal,86.14,62,0
+63,"Howl‘s Moving Castle",86.13,Normal,86.13,63,0
+64,"Code Geass: Lelouch of the Rebellion",86.13,Normal,86.13,64,0
+65,"Perfect Blue",86.1,Normal,86.1,65,0
+66,"Mushoku Tensei: Jobless Reincarnation Cour 2",85.96,Normal,85.96,66,0
+67,"OSHI NO KO Season 2",85.94,Normal,85.94,67,0
+68,"Delicious in Dungeon",85.91,Normal,85.91,68,0
+69,"Gurren Lagann",85.91,Normal,85.91,69,0
+70,Gintama,85.81,Normal,85.81,70,0
+71,"JoJo's Bizarre Adventure: Golden Wind",85.8,Normal,85.8,71,0
+72,"Princess Mononoke",85.78,Normal,85.78,72,0
+73,"Kizumonogatari Part 2: Nekketsu",85.77,Normal,85.77,73,0
+74,"The Tatami Galaxy",85.62,Normal,85.62,74,0
+75,"Solo Leveling Season 2 -Arise from the Shadow-",85.61,Normal,85.61,75,0
+76,"JoJo's Bizarre Adventure: Diamond is Unbreakable",85.55,Normal,85.55,76,0
+77,MUSHI-SHI,85.53,Normal,85.53,77,0
+78,"Made in Abyss",85.51,Normal,85.51,78,0
+79,"JUJUTSU KAISEN",85.45,Normal,85.45,79,0
+80,"Rascal Does Not Dream of a Dreaming Girl",85.45,Normal,85.45,80,0
+81,"Fate/Zero Season 2",85.44,Normal,85.44,81,0
+82,"The Fragrant Flower Blooms With Dignity",85.39,Normal,85.39,82,0
+83,"Death Note",85.37,Normal,85.37,83,0
+84,Berserk,85.36,Normal,85.36,84,0
+85,"Steins;Gate 0",85.33,Normal,85.33,85,0
+86,"GTO: Great Teacher Onizuka",85.32,Normal,85.32,86,0
+87,"Re:ZERO -Starting Life in Another World- Season 3",85.06,"Review bombed",85.31,92,5
+88,"Mob Psycho 100",85.26,Normal,85.26,87,-1
+89,"I Want to Eat Your Pancreas",85.21,Normal,85.21,88,-1
+90,"Your lie in April",85.18,Normal,85.18,89,-1
+91,"BANANA FISH",85.08,Normal,85.08,90,-1
+92,"Samurai Champloo",85.06,Normal,85.06,91,-1
+93,"Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",85.01,Normal,85.01,93,0
+94,"Re:ZERO -Starting Life in Another World- Season 2 Part 2",84.94,Normal,84.94,94,0
+95,"OSHI NO KO",84.91,Normal,84.91,95,0
+96,"A Place Further Than the Universe",84.84,Normal,84.84,96,0
+97,"HAIKYU!! TO THE TOP",84.59,"Review bombed",84.69,101,4
+98,"The Disastrous Life of Saiki K. Season 2",84.68,Normal,84.68,97,-1
+99,HAIKYU!!,84.65,Normal,84.65,98,-1
+100,"Violet Evergarden: Eternity and the Auto Memory Doll",84.65,Normal,84.65,99,-1
+101,"Ranking of Kings",84.6,Normal,84.6,100,-1
+102,"Chainsaw Man",84.55,Normal,84.55,102,0
+103,"That Time I Got Reincarnated as a Slime Season 4",84.47,Normal,84.47,103,0
+104,"The Promised Neverland",84.44,Normal,84.44,104,0
+105,"Assassination Classroom Second Season",84.41,Normal,84.41,105,0
+106,"DAN DA DAN Season 2",84.39,Normal,84.39,106,0
+107,"JUJUTSU KAISEN 0",84.36,Normal,84.36,107,0
+108,"Neon Genesis Evangelion",84.32,Normal,84.32,108,0
+109,"Wolf Children",84.32,Normal,84.32,109,0
+110,"Grave of the Fireflies",84.32,Normal,84.32,110,0
+111,"Summer Time Rendering",84.32,Normal,84.32,111,0
+112,"Mushoku Tensei: Jobless Reincarnation Season 2 Part 2",84.17,Normal,84.17,112,0
+113,"SPY x FAMILY",84.06,Normal,84.06,113,0
+114,"Kaguya-sama: Love is War",84.06,Normal,84.06,114,0
+115,"86 EIGHTY-SIX",84.03,Normal,84.03,115,0
+116,"The Disastrous Life of Saiki K.",83.98,Normal,83.98,116,0
+117,"Puella Magi Madoka Magica",83.96,Normal,83.96,117,0
+118,"DAN DA DAN",83.95,Normal,83.95,118,0
+119,"Land of the Lustrous",83.92,Normal,83.92,119,0
+120,"Naruto: Shippuden",83.91,Normal,83.91,120,0
+121,"March comes in like a lion",83.9,Normal,83.9,121,0
+122,"Attack on Titan: No Regrets",83.86,Normal,83.86,122,0
+123,given,83.85,Normal,83.85,123,0
+124,"Demon Slayer: Kimetsu no Yaiba",83.84,Normal,83.84,124,0
+125,"Nichijou - My Ordinary Life",83.79,Normal,83.79,125,0
+126,"Re:ZERO -Starting Life in Another World- Season 2",83.75,Normal,83.75,126,0
+127,"Yu Yu Hakusho: Ghostfiles",83.72,Normal,83.72,127,0
+128,"Josee, the Tiger and the Fish",83.72,Normal,83.72,128,0
+129,"JoJo's Bizarre Adventure: Stardust Crusaders - Battle in Egypt",83.72,Normal,83.72,129,0
+130,"Dr. STONE New World Part 2",83.7,Normal,83.7,130,0
+131,"That Time I Got Reincarnated as a Slime Season 2",83.66,Normal,83.66,131,0
+132,"Kizumonogatari Part 1: Tekketsu",83.65,Normal,83.65,132,0
+133,"One-Punch Man",83.63,Normal,83.63,133,0
+134,"Demon Slayer: Kimetsu no Yaiba Mugen Train Arc",83.52,Normal,83.52,134,0
+135,"That Time I Got Reincarnated as a Slime Season 2 Part 2",83.5,Normal,83.5,135,0
+136,"KONOSUBA -God's blessing on this wonderful world! 3",83.46,Normal,83.46,136,0
+137,"My Teen Romantic Comedy SNAFU Climax!",83.46,Normal,83.46,137,0
+138,Gachiakuta,83.43,Normal,83.43,138,0
+139,"KONOSUBA -God's blessing on this wonderful world!- Legend of Crimson",83.41,Normal,83.41,139,0
+140,Bakemonogatari,83.38,Normal,83.38,140,0
+141,"Grand Blue Dreaming",83.34,Normal,83.34,141,0
+142,"Fruits Basket (2019)",83.24,Normal,83.24,142,0
+143,"My Hero Academia Season 6",83.15,Normal,83.15,143,0
+144,"My Dress-Up Darling Season 2",83.14,Normal,83.14,144,0
+145,"Hell’s Paradise Season 2",82.95,"Review bombed",83.11,150,5
+146,"Maquia: When the Promised Flower Blooms",83.11,Normal,83.11,145,-1
+147,"My Hero Academia Season 7",83.07,Normal,83.07,146,-1
+148,"Steins;Gate The Movie – Load Region of Déjà Vu",83.07,Normal,83.07,147,-1
+149,"K-ON! Season 2",83.04,Normal,83.04,148,-1
+150,"The Eminence in Shadow Season 2",82.99,Normal,82.99,149,-1
+151,"Vivy -Fluorite Eye's Song-",82.95,Normal,82.95,151,0
+152,"Welcome to the N-H-K",82.9,Normal,82.9,152,0
+153,"Mushoku Tensei: Jobless Reincarnation",82.8,Normal,82.8,153,0
+154,Barakamon,82.79,Normal,82.79,154,0
+155,"Fate/stay night: Unlimited Blade Works 2nd Season",82.74,Normal,82.74,155,0
+156,"A Sign of Affection",82.72,Normal,82.72,156,0
+157,"Tengoku Daimakyo",82.69,Normal,82.69,157,0
+158,"Great Pretender",82.57,Normal,82.57,158,0
+159,"Bungo Stray Dogs 3",82.56,Normal,82.56,159,0
+160,ERASED,82.53,Normal,82.53,160,0
+161,"Dr. STONE",82.53,Normal,82.53,161,0
+162,"Girls' Last Tour",82.53,Normal,82.53,162,0
+163,Suzume,82.51,Normal,82.51,163,0
+164,"Parasyte -the maxim-",82.5,Normal,82.5,164,0
+165,"To Your Eternity",82.49,Normal,82.49,165,0
+166,"SPY x FAMILY Cour 2",82.46,Normal,82.46,166,0
+167,"Kiki's Delivery Service",82.43,Normal,82.43,167,0
+168,"Kaiju No. 8",82.43,Normal,82.43,168,0
+169,"Weathering With You",82.4,Normal,82.4,169,0
+170,Horimiya,82.39,Normal,82.39,170,0
+171,PSYCHO-PASS,82.36,Normal,82.36,171,0
+172,"Re:ZERO -Starting Life in Another World-",82.35,Normal,82.35,172,0
+173,"Blue Box",82.34,Normal,82.34,173,0
+174,"Kuroko's Basketball 3",82.32,Normal,82.32,174,0
+175,"Dr. STONE New World",82.31,Normal,82.31,175,0
+176,"Laid-Back Camp",82.31,Normal,82.31,176,0
+177,Baccano!,82.29,Normal,82.29,177,0
+178,"Mushoku Tensei: Jobless Reincarnation Season 2",82.26,Normal,82.26,178,0
+179,"Dr. STONE: STONE WARS",82.16,Normal,82.16,179,0
+180,Dororo,82.15,Normal,82.15,180,0
+181,"Horimiya: The Missing Pieces",82.14,Normal,82.14,181,0
+182,Fate/Zero,82.1,Normal,82.1,182,0
+183,"Miss Kobayashi's Dragon Maid S",82.1,Normal,82.1,183,0
+184,"The Summer Hikaru Died",82.0,Normal,82.0,184,0
+185,"Lycoris Recoil",81.99,Normal,81.99,185,0
+186,"The Eminence in Shadow",81.98,Normal,81.98,186,0
+187,"Bungo Stray Dogs 2",81.93,Normal,81.93,187,0
+188,"Hellsing Ultimate",81.9,Normal,81.9,188,0
+189,"Sentenced to Be a Hero",81.87,Normal,81.87,189,0
+190,"Demon Slayer: Kimetsu no Yaiba Swordsmith Village Arc",81.84,Normal,81.84,190,0
+191,"Ouran High School Host Club",81.84,Normal,81.84,191,0
+192,"Solo Leveling",81.83,Normal,81.83,192,0
+193,"Kamisama Kiss",81.82,Normal,81.82,193,0
+194,"The Dangers in My Heart",81.81,Normal,81.81,194,0
+195,"Rascal Does Not Dream of Bunny Girl Senpai",81.77,Normal,81.77,195,0
+196,"My Teen Romantic Comedy SNAFU TOO!",81.75,Normal,81.75,196,0
+197,"Dragon Ball Z",81.73,Normal,81.73,197,0
+198,"Moriarty the Patriot",81.71,Normal,81.71,198,0
+199,"My Neighbor Totoro",81.7,Normal,81.7,199,0
+200,"SPY x FAMILY Season 2",81.65,Normal,81.65,200,0
+201,"KONOSUBA -God's blessing on this wonderful world! 2",81.64,Normal,81.64,201,0
+202,Naruto,81.58,Normal,81.58,202,0
+203,"Shangri-La Frontier",81.55,Normal,81.55,203,0
+204,"Magi: The Kingdom of Magic",81.51,Normal,81.51,204,0
+205,"My Dress-Up Darling",81.33,Normal,81.33,205,0
+206,"Kuroko's Basketball 2",81.3,Normal,81.3,206,0
+207,"JoJo's Bizarre Adventure: STONE OCEAN",81.29,Normal,81.29,207,0
+208,"Serial Experiments Lain",81.27,Normal,81.27,208,0
+209,"Ghost in the Shell",81.26,Normal,81.26,209,0
+210,"Hell’s Paradise",81.19,Normal,81.19,210,0
+211,"Fate/stay night [Heaven's Feel] I. presage flower",81.19,Normal,81.19,211,0
+212,"Fate/stay night: Unlimited Blade Works",81.16,Normal,81.16,212,0
+213,"That Time I Got Reincarnated as a Slime",81.05,Normal,81.05,213,0
+214,"Anohana: The Flower We Saw That Day",81.03,Normal,81.03,214,0
+215,Trigun,80.98,Normal,80.98,215,0
+216,"SK8 the Infinity",80.96,Normal,80.96,216,0
+217,"Death Parade",80.92,Normal,80.92,217,0
+218,"Noragami Aragoto",80.91,Normal,80.91,218,0
+219,"Sound! Euphonium",80.9,Normal,80.9,219,0
+220,"Spice and Wolf",80.86,Normal,80.86,220,0
+221,"BLUE LOCK",80.81,Normal,80.81,221,0
+222,HINAMATSURI,80.77,Normal,80.77,222,0
+223,"The Quintessential Quintuplets 2",80.72,Normal,80.72,223,0
+224,"Overlord IV",80.71,Normal,80.71,224,0
+225,"From the New World",80.7,Normal,80.7,225,0
+226,Ponyo,80.69,Normal,80.69,226,0
+227,"Daily Lives of High School Boys",80.63,Normal,80.63,227,0
+228,"Demon Slayer: Kimetsu no Yaiba Hashira Training Arc",80.56,Normal,80.56,228,0
+229,"Asobi Asobase - workshop of fun -",80.54,Normal,80.54,229,0
+230,"Into the Forest of Fireflies' Light",80.54,Normal,80.54,230,0
+231,"No Game, No Life Zero",80.53,Normal,80.53,231,0
+232,"JoJo's Bizarre Adventure: Stardust Crusaders",80.51,Normal,80.51,232,0
+233,"My Hero Academia Season 2",80.46,Normal,80.46,233,0
+234,"Yona of the Dawn",80.45,Normal,80.45,234,0
+235,Bleach,80.42,Normal,80.42,235,0
+236,"Black Clover",80.4,Normal,80.4,236,0
+237,"Assassination Classroom",80.35,Normal,80.35,237,0
+238,Dorohedoro,80.33,Normal,80.33,238,0
+239,Nisemonogatari,80.19,Normal,80.19,239,0
+240,"My Hero Academia Season 3",80.18,Normal,80.18,240,0
+241,Akira,80.14,Normal,80.14,241,0
+242,"Wistoria: Wand and Sword",79.98,Normal,79.98,242,0
+243,"Fullmetal Alchemist",79.96,Normal,79.96,243,0
+244,"Call of the Night",79.95,Normal,79.95,244,0
+245,"KONOSUBA -God's blessing on this wonderful world!",79.84,Normal,79.84,245,0
+246,"My Hero Academia: Heroes Rising",79.75,Normal,79.75,246,0
+247,"My Hero Academia Season 4",79.75,Normal,79.75,247,0
+248,"Classroom of the Elite Season 2",79.73,Normal,79.73,248,0
+249,Paprika,79.73,Normal,79.73,249,0
+250,"Kimi ni Todoke: From Me to You",79.7,Normal,79.7,250,0
+251,"Kill la Kill",79.7,Normal,79.7,251,0
+252,FLCL,79.67,Normal,79.67,252,0
+253,"Komi Can't Communicate Part 2",79.61,Normal,79.61,253,0
+254,"Kaiju No. 8 Season 2",79.61,Normal,79.61,254,0
+255,Hyouka,79.58,Normal,79.58,255,0
+256,"Food Wars! The Second Plate",79.53,Normal,79.53,256,0
+257,Durarara!!,79.52,Normal,79.52,257,0
+258,"Wotakoi: Love is Hard for Otaku",79.5,Normal,79.5,258,0
+259,"Terror in Resonance",79.47,Normal,79.47,259,0
+260,"Black Lagoon",79.46,Normal,79.46,260,0
+261,"Kuroko's Basketball",79.42,Normal,79.42,261,0
+262,"Daemons of the Shadow Realm",79.42,Normal,79.42,262,0
+263,Tsukigakirei,79.41,Normal,79.41,263,0
+264,"Classroom of the Elite Season 3",79.37,Normal,79.37,264,0
+265,"Fire Force Season 2",79.33,Normal,79.33,265,0
+266,"My Teen Romantic Comedy SNAFU",79.28,Normal,79.28,266,0
+267,K-ON!,79.26,Normal,79.26,267,0
+268,"Yuri!!! on ICE",79.23,Normal,79.23,268,0
+269,"Food Wars!",79.21,Normal,79.21,269,0
+270,"The Case Study of Vanitas",79.18,Normal,79.18,270,0
+271,"The Ancient Magus' Bride",79.15,Normal,79.15,271,0
+272,"Lovely Complex",79.1,Normal,79.1,272,0
+273,"That Time I Got Reincarnated as a Slime Season 3",79.07,Normal,79.07,273,0
+274,"Toilet-bound Hanako-kun",79.06,Normal,79.06,274,0
+275,"Dragon Ball",79.04,Normal,79.04,275,0
+276,"MASHLE: MAGIC AND MUSCLES Season 2",79.0,Normal,79.0,276,0
+277,ReLIFE,78.99,Normal,78.99,277,0
+278,Maid-Sama!,78.94,Normal,78.94,278,0
+279,"The Angel Next Door Spoils Me Rotten",78.92,Normal,78.92,279,0
+280,"The Pet Girl of Sakurasou",78.84,Normal,78.84,280,0
+281,"Magi: The Labyrinth of Magic",78.82,Normal,78.82,281,0
+282,Noragami,78.81,Normal,78.81,282,0
+283,"Food Wars! The Third Plate",78.8,Normal,78.8,283,0
+284,"The Girl Who Leapt Through Time",78.75,Normal,78.75,284,0
+285,"BEASTARS Season 2",78.72,Normal,78.72,285,0
+286,Toradora!,78.71,Normal,78.71,286,0
+287,"Saga of Tanya the Evil",78.7,Normal,78.7,287,0
+288,"My Love Story with Yamada-kun at Lv999",78.6,Normal,78.6,288,0
+289,"Soul Eater",78.54,Normal,78.54,289,0
+290,"Evangelion: 1.0 You Are (Not) Alone",78.53,Normal,78.53,290,0
+291,"Little Witch Academia (TV)",78.44,Normal,78.44,291,0
+292,"WIND BREAKER",78.41,Normal,78.41,292,0
+293,"Overlord III",78.39,Normal,78.39,293,0
+294,"Angel Beats!",78.38,Normal,78.38,294,0
+295,"Nekomonogatari Black",78.37,Normal,78.37,295,0
+296,"Miss Kobayashi's Dragon Maid",78.37,Normal,78.37,296,0
+297,"Golden Kamuy",78.34,Normal,78.34,297,0
+298,"Food Wars! The Third Plate: Totsuki Train Arc",78.31,Normal,78.31,298,0
+299,"Bungo Stray Dogs",78.28,Normal,78.28,299,0
+300,"Plastic Memories",78.21,Normal,78.21,300,0
+301,"Darker than Black",78.14,Normal,78.14,301,0
+302,"JoJo's Bizarre Adventure (TV)",78.12,Normal,78.12,302,0
+303,"Tokyo Revengers",78.11,Normal,78.11,303,0
+304,"TONIKAWA: Over The Moon For You",78.1,Normal,78.1,304,0
+305,InuYasha,78.08,Normal,78.08,305,0
+306,"My Hero Academia",78.03,Normal,78.03,306,0
+307,"No Game, No Life",78.02,Normal,78.02,307,0
+308,"Blue Period",77.98,Normal,77.98,308,0
+309,Clannad,77.97,Normal,77.97,309,0
+310,BEASTARS,77.78,Normal,77.78,310,0
+311,"TSUKIMICHI -Moonlit Fantasy-",77.76,Normal,77.76,311,0
+312,"Snow White with the Red Hair",77.74,Normal,77.74,312,0
+313,"My Love Story!!",77.73,Normal,77.73,313,0
+314,"Welcome to Demon School! Iruma-kun",77.68,Normal,77.68,314,0
+315,"My Happy Marriage",77.62,Normal,77.62,315,0
+316,Overlord,77.58,Normal,77.58,316,0
+317,"The Rising of the Shield Hero",77.58,Normal,77.58,317,0
+318,"Devilman Crybaby",77.54,Normal,77.54,318,0
+319,"Classroom of the Elite",77.52,Normal,77.52,319,0
+320,"Fire Force",77.5,Normal,77.5,320,0
+321,"Monthly Girls' Nozaki-kun",77.49,Normal,77.49,321,0
+322,"Tokyo Ghoul",77.46,Normal,77.46,322,0
+323,"91 Days",77.41,Normal,77.41,323,0
+324,"Zom 100: Bucket List of the Dead",77.38,Normal,77.38,324,0
+325,"Ergo Proxy",77.36,Normal,77.36,325,0
+326,"Tomo-chan Is a Girl!",77.3,Normal,77.3,326,0
+327,"More than a Married Couple, but Not Lovers.",77.27,Normal,77.27,327,0
+328,"Komi Can’t Communicate",77.23,Normal,77.23,328,0
+329,"Food Wars! The Fourth Plate",77.19,Normal,77.19,329,0
+330,"The Melancholy of Haruhi Suzumiya",77.18,Normal,77.18,330,0
+331,"Log Horizon",77.15,Normal,77.15,331,0
+332,"The Last: Naruto the Movie",76.99,Normal,76.99,332,0
+333,"SAKAMOTO DAYS",76.95,Normal,76.95,333,0
+334,"MASHLE: MAGIC AND MUSCLES",76.92,Normal,76.92,334,0
+335,"Tomodachi Game",76.89,Normal,76.89,335,0
+336,"Tokyo Revengers Season 2",76.73,Normal,76.73,336,0
+337,"The Quintessential Quintuplets",76.72,Normal,76.72,337,0
+338,"Fairy Tail Final Season",76.72,Normal,76.72,338,0
+339,"Overlord II",76.64,Normal,76.64,339,0
+340,"Love, Chunibyo & Other Delusions",76.63,Normal,76.63,340,0
+341,Charlotte,76.62,Normal,76.62,341,0
+342,"When They Cry",76.55,Normal,76.55,342,0
+343,"Alya Sometimes Hides Her Feelings in Russian",76.44,Normal,76.44,343,0
+344,"Blue Spring Ride",76.39,Normal,76.39,344,0
+345,"Sword Art Online: Alicization",76.38,Normal,76.38,345,0
+346,"Golden Time",76.37,Normal,76.37,346,0
+347,"BLUE LOCK Season 2",76.3,Normal,76.3,347,0
+348,"Sword Art Online: Alicization - War of Underworld",76.28,Normal,76.28,348,0
+349,"The Garden of Words",76.19,Normal,76.19,349,0
+350,Orange,76.18,Normal,76.18,350,0
+351,"Lucky☆Star",76.16,Normal,76.16,351,0
+352,"The Devil is a Part-Timer!",75.94,Normal,75.94,352,0
+353,"Seraph of the End: Battle in Nagoya",75.84,Normal,75.84,353,0
+354,"Akudama Drive",75.77,Normal,75.77,354,0
+355,"Kokoro Connect",75.72,Normal,75.72,355,0
+356,"The Millionaire Detective - Balance: UNLIMITED",75.63,Normal,75.63,356,0
+357,"Sword Art Online: Alicization - War of Underworld Part 2",75.55,Normal,75.55,357,0
+358,"A Certain Scientific Railgun",75.53,Normal,75.53,358,0
+359,"Fairy Tail Series 2",75.53,Normal,75.53,359,0
+360,"One-Punch Man Season 2",75.52,Normal,75.52,360,0
+361,"Tower of God",75.4,Normal,75.4,361,0
+362,"My Hero Academia: Two Heroes",75.38,Normal,75.38,362,0
+363,"Beyond the Boundary",75.36,Normal,75.36,363,0
+364,"Wandering Witch: The Journey of Elaina",75.36,Normal,75.36,364,0
+365,"Blood Blockade Battlefront",75.36,Normal,75.36,365,0
+366,"Teasing Master Takagi-san",75.33,Normal,75.33,366,0
+367,"Grimgar of Fantasy and Ash",75.27,Normal,75.27,367,0
+368,"WONDER EGG PRIORITY",75.23,Normal,75.23,368,0
+369,"Is It Wrong to Try to Pick Up Girls in a Dungeon? III",75.15,Normal,75.15,369,0
+370,"Love, Chunibyo & Other Delusions - Heart Throb -",75.0,Normal,75.0,370,0
+371,"Tsuredure Children",74.84,Normal,74.84,371,0
+372,Gate,74.84,Normal,74.84,372,0
+373,"ZOMBIE LAND SAGA",74.75,Normal,74.75,373,0
+374,"Sword Art Online the Movie: Ordinal Scale",74.69,Normal,74.69,374,0
+375,"Cells at Work!",74.67,Normal,74.67,375,0
+376,"INUYASHIKI LAST HERO",74.67,Normal,74.67,376,0
+377,"My Hero Academia Season 5",74.62,Normal,74.62,377,0
+378,"BOFURI: I Don't Want to Get Hurt, so I'll Max Out My Defense.",74.61,Normal,74.61,378,0
+379,"Seraph of the End: Vampire Reign",74.46,Normal,74.46,379,0
+380,"My Next Life as a Villainess: All Routes Lead to Doom!",74.46,Normal,74.46,380,0
+381,"Dragon Ball Super",74.36,Normal,74.36,381,0
+382,"The Seven Deadly Sins: Revival of the Commandments",74.36,Normal,74.36,382,0
+383,"Prison School",74.24,Normal,74.24,383,0
+384,"Akame ga Kill!",74.2,Normal,74.2,384,0
+385,"A Whisker Away",74.19,Normal,74.19,385,0
+386,"Pokémon",74.15,Normal,74.15,386,0
+387,"The Daily Life of the Immortal King",74.14,Normal,74.14,387,0
+388,Nisekoi,74.09,Normal,74.09,388,0
+389,"The Seven Deadly Sins",73.97,Normal,73.97,389,0
+390,"Cautious Hero: The Hero Is Overpowered but Overly Cautious",73.93,Normal,73.93,390,0
+391,"Black Butler",73.89,Normal,73.89,391,0
+392,"Is It Wrong to Try to Pick Up Girls in a Dungeon?",73.89,Normal,73.89,392,0
+393,"Yamada and the Seven Witches",73.88,Normal,73.88,393,0
+394,"Haven't You Heard? I'm Sakamoto",73.65,Normal,73.65,394,0
+395,"Saekano: How to Raise a Boring Girlfriend",73.61,Normal,73.61,395,0
+396,"Blue Exorcist",73.55,Normal,73.55,396,0
+397,"My Little Monster",73.39,Normal,73.39,397,0
+398,"Amagi Brilliant Park",73.34,Normal,73.34,398,0
+399,BAKI,73.33,Normal,73.33,399,0
+400,Hellsing,73.1,Normal,73.1,400,0
+401,"The Misfit of Demon King Academy: History’s Strongest Demon King Reincarnates and Goes to School with His Descendants",73.09,Normal,73.09,401,0
+402,"Fairy Tail",73.08,Normal,73.08,402,0
+403,Mieruko-chan,73.04,Normal,73.04,403,0
+404,"The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat",72.98,Normal,72.98,404,0
+405,"So I'm a Spider, So What?",72.94,Normal,72.94,405,0
+406,"Blue Exorcist: Kyoto Saga",72.83,Normal,72.83,406,0
+407,"Chivalry of a Failed Knight",72.72,Normal,72.72,407,0
+408,"Food Wars! The Fifth Plate",72.62,Normal,72.62,408,0
+409,"Free! -Iwatobi Swim Club-",72.6,Normal,72.6,409,0
+410,"5 Centimeters per Second",72.57,Normal,72.57,410,0
+411,Kiznaiver,72.56,Normal,72.56,411,0
+412,"Is It Wrong to Try to Pick Up Girls in a Dungeon? II",72.53,Normal,72.53,412,0
+413,"The Way of the Househusband",72.44,Normal,72.44,413,0
+414,"The Fruit of Grisaia",72.38,Normal,72.38,414,0
+415,"GOBLIN SLAYER",72.32,Normal,72.32,415,0
+416,Nisekoi:,72.32,Normal,72.32,416,0
+417,"High School DxD NEW",72.19,Normal,72.19,417,0
+418,Another,72.1,Normal,72.1,418,0
+419,"How a Realist Hero Rebuilt the Kingdom",72.05,Normal,72.05,419,0
+420,"Say ""I love you"".",72.03,Normal,72.03,420,0
+421,"High School DxD BorN",71.93,Normal,71.93,421,0
+422,"Kakegurui xx",71.78,Normal,71.78,422,0
+423,K,71.69,Normal,71.69,423,0
+424,"The Rising of the Shield Hero Season 3",71.63,Normal,71.63,424,0
+425,"Higehiro: After Being Rejected, I Shaved and Took in a High School Runaway",71.63,Normal,71.63,425,0
+426,"ORESUKI: Are you the only one who loves me?",71.6,Normal,71.6,426,0
+427,Kakegurui,71.52,Normal,71.52,427,0
+428,BLEND-S,71.33,Normal,71.33,428,0
+429,"Kabaneri of the Iron Fortress",71.3,Normal,71.3,429,0
+430,"Sword Art Online",71.19,Normal,71.19,430,0
+431,"DARLING in the FRANXX",71.12,Normal,71.12,431,0
+432,"The Irregular at Magic High School",71.09,Normal,71.09,432,0
+433,"Darwin's Game",71.08,Normal,71.08,433,0
+434,"A Certain Magical Index",71.05,Normal,71.05,434,0
+435,"The God of High School",70.76,Normal,70.76,435,0
+436,"Bottom-Tier Character Tomozaki",70.65,Normal,70.65,436,0
+437,"takt op.Destiny",70.52,Normal,70.52,437,0
+438,"Seirei Gensouki: Spirit Chronicles",70.49,Normal,70.49,438,0
+439,"SHIMONETA: A Boring World Where the Concept of Dirty Jokes Doesn’t Exist",70.41,Normal,70.41,439,0
+440,"High School DxD",70.37,Normal,70.37,440,0
+441,"Guilty Crown",70.34,Normal,70.34,441,0
+442,"DON'T TOY WITH ME, MISS NAGATORO",70.32,Normal,70.32,442,0
+443,"The Future Diary",70.2,Normal,70.2,443,0
+444,"Sword Art Online Alternative: Gun Gale Online",70.19,Normal,70.19,444,0
+445,"Blood Lad",70.07,Normal,70.07,445,0
+446,"Danganronpa: The Animation",70.06,Normal,70.06,446,0
+447,"Date A Live II",69.9,Normal,69.9,447,0
+448,"Fate/stay night",69.48,Normal,69.48,448,0
+449,"Elfen Lied",69.48,Normal,69.48,449,0
+450,"Shikimori's Not Just a Cutie",69.37,Normal,69.37,450,0
+451,"I've Been Killing Slimes for 300 Years and Maxed Out My Level",69.3,Normal,69.3,451,0
+452,"Date A Live",69.28,Normal,69.28,452,0
+453,"Akashic Records of Bastard Magic Instructor",69.26,Normal,69.26,453,0
+454,"The Misfit of Demon King Academy Ⅱ: History's Strongest Demon King Reincarnates and Goes to School with His Descendants",69.23,Normal,69.23,454,0
+455,In/Spectre,69.18,Normal,69.18,455,0
+456,BTOOOM!,69.02,Normal,69.02,456,0
+457,"Scum's Wish",68.98,Normal,68.98,457,0
+458,"Angels of Death",68.95,Normal,68.95,458,0
+459,"Himouto! Umaru-chan",68.71,Normal,68.71,459,0
+460,"The Familiar of Zero",68.57,Normal,68.57,460,0
+461,Haganai,68.49,Normal,68.49,461,0
+462,"Tokyo Ghoul √A",68.37,Normal,68.37,462,0
+463,"The Seven Deadly Sins: Signs of A Holy War",68.32,Normal,68.32,463,0
+464,"TRINITY SEVEN",68.18,Normal,68.18,464,0
+465,"Deadman Wonderland",68.17,Normal,68.17,465,0
+466,"Uzaki-chan Wants to Hang Out!",68.14,Normal,68.14,466,0
+467,"WataMote: No Matter How I Look At It, It's You Guys' Fault I'm Not Popular!",67.82,Normal,67.82,467,0
+468,"Black Bullet",67.78,Normal,67.78,468,0
+469,"High School of the Dead",67.65,Normal,67.65,469,0
+470,Gleipnir,67.55,Normal,67.55,470,0
+471,"How NOT to Summon a Demon Lord",66.89,Normal,66.89,471,0
+472,"Sword Art Online II",66.78,Normal,66.78,472,0
+473,"The Seven Deadly Sins: Dragon's Judgement",66.74,Normal,66.74,473,0
+474,"The Devil is a Part-Timer! Season 2",66.71,Normal,66.71,474,0
+475,Rent-a-Girlfriend,66.71,Normal,66.71,475,0
+476,"Monster Musume: Everyday Life With Monster Girls",66.63,Normal,66.63,476,0
+477,"Masamune-kun's Revenge",66.62,Normal,66.62,477,0
+478,"Arifureta: From Commonplace to World's Strongest",66.43,Normal,66.43,478,0
+479,"The Rising of the Shield Hero Season 2",66.18,Normal,66.18,479,0
+480,"To Love Ru",66.09,Normal,66.09,480,0
+481,Oreimo,65.97,Normal,65.97,481,0
+482,GAMERS!,65.82,Normal,65.82,482,0
+483,"The Asterisk War",65.75,Normal,65.75,483,0
+484,"Wise Man’s Grandchild",65.61,Normal,65.61,484,0
+485,"Domestic Girlfriend",64.98,Normal,64.98,485,0
+486,Plunderer,64.36,Normal,64.36,486,0
+487,"The Seven Deadly Sins: Imperial Wrath of the Gods",64.32,Normal,64.32,487,0
+488,"And you thought there is never a girl online?",64.28,Normal,64.28,488,0
+489,"I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too",64.15,Normal,64.15,489,0
+490,"Tokyo Ghoul:re 2",63.97,Normal,63.97,490,0
+491,"The Testament of Sister New Devil",63.78,Normal,63.78,491,0
+492,"Tokyo Ghoul:re",63.0,Normal,63.0,492,0
+493,Citrus,62.03,Normal,62.03,493,0
+494,"Eromanga Sensei",60.63,Normal,60.63,494,0
+495,"My First Girlfriend is a Gal",60.31,Normal,60.31,495,0
+496,"Redo of Healer",59.43,Normal,59.43,496,0
+497,"Boruto: Naruto Next Generations",58.62,Normal,58.62,497,0
+498,"In Another World With My Smartphone",58.57,Normal,58.57,498,0
+499,"The Promised Neverland Season 2",54.16,Normal,54.16,499,0
+500,"One-Punch Man Season 3",52.15,Normal,52.15,500,0

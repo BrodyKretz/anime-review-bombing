@@ -19,12 +19,41 @@ AniList's public API reports how many users gave each anime each score from 10 t
 
 The data only shows vote counts, not individual voters, so the fair score is an estimate.
 
+## How review bombing is detected
+
+For each anime, the lowest-score votes (10) are divided by the second-lowest votes (20). Across the 500 anime that ratio averages 1.96. An anime is flagged when its ratio is at least twice that average.
+
+For a flagged anime, the votes removed are the lowest-score votes beyond what an average anime would have for its second-lowest count. The fair score is the score recomputed without them.
+
+## Findings
+
+- 26 of the 500 anime are flagged as review bombed, with 9,874 votes removed in total.
+- The scores barely move. The average gain is 0.2 points out of 100 and the largest is 0.43 (Fullmetal Alchemist: Brotherhood, 1,885 votes removed out of 357,549).
+- The rankings move a little more because top scores sit close together. 18 anime move up, 34 move down and 448 stay put. The biggest climb is Witch Hat Atelier, from 60th to 54th.
+- Review bombing targets the top of the chart. 24 of the 26 flagged anime score 85 or higher, about one in four anime in that band.
+- It is more common for recent anime: 10.1% of those from 2020 on are flagged, against 2.4% for 2010 to 2019.
+- Sports is the most affected genre, with 5 of its 17 anime flagged (four Haikyu!! seasons and Hajime no Ippo).
+
+## Limits
+
+- The data has vote counts, not voters, so removed votes are an estimate and no individual reviewer is identified.
+- Highly rated anime get very few honest low votes, which makes their ratio easy to push up. Some of the flagged anime may have a high ratio for that reason alone.
+- The cut-off of twice the average is a judgment call. A lower cut-off flags more anime.
+
 ## Files
 
 - `pipeline/collect.py` pulls the 500 most popular anime from the AniList API.
-- `sql/01_schema.sql` creates the six tables.
 - `pipeline/load.py` builds `data/anime.db` from the collected data.
+- `sql/01_schema.sql` creates the six data tables.
+- `sql/02_explore.sql` looks at the vote spread and picks the cut-off.
+- `sql/03_detect.sql` flags the review bombed anime.
+- `sql/04_fair_score.sql` removes the excess votes and recomputes each score.
+- `sql/05_rankings.sql` ranks every anime before and after.
+- `sql/06_summaries.sql` breaks the results down by genre, studio, year and score.
 - `data/anime.db` is the SQLite database as collected on November 30, 2026.
+- `results/anime_rankings.csv` is the final table of all 500 anime.
+
+Run a SQL file with `sqlite3 data/anime.db < sql/03_detect.sql`. Files 03 to 05 build on each other, so run them in order.
 
 ## Tables
 
@@ -36,3 +65,6 @@ The data only shows vote counts, not individual voters, so the fair score is an 
 | `anime_genres` | anime and genre | 1,960 |
 | `studios` | studio | 107 |
 | `anime_studios` | anime and main studio | 532 |
+| `vote_ratios` | anime, with its low-vote ratio and flag | 500 |
+| `fair_scores` | anime, with original and fair score | 500 |
+| `rankings` | anime, with rank before and after | 500 |
