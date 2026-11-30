@@ -52,6 +52,8 @@ For a flagged anime, the votes removed are the lowest-score votes beyond what an
 - `sql/06_summaries.sql` breaks the results down by genre, studio, year and score.
 - `data/anime.db` is the SQLite database as collected on November 30, 2026.
 - `results/anime_rankings.csv` is the final table of all 500 anime.
+- `pipeline/build_workbook.py` builds the Excel workbook from the database.
+- `results/anime_review_bombing.xlsx` holds the Excel Table of all 500 anime, with arrows on the rank change, and a genre table for the Pivot Table.
 
 Run a SQL file with `sqlite3 data/anime.db < sql/03_detect.sql`. Files 03 to 05 build on each other, so run them in order.
 
