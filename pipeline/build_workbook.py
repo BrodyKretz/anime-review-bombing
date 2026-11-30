@@ -7,6 +7,7 @@ from openpyxl.styles import Alignment, Font
 from openpyxl.worksheet.table import Table, TableStyleInfo
 
 from load import DATABASE_PATH
+from pivot import add_genre_pivot
 
 WORKBOOK_PATH = Path("results/anime_review_bombing.xlsx")
 
@@ -90,7 +91,7 @@ def build_workbook(database_path, workbook_path):
 
     rankings_sheet = add_table_sheet(
         workbook, "Rankings", "Rankings", RANKINGS_HEADERS, rankings,
-        [10, 8, 10, 52, 15, 10, 8, 8, 10, 10, 8, 9],
+        [15, 13, 16, 52, 16, 11, 13, 13, 12, 14, 10, 12],
     )
     last_row = len(rankings) + 1
     # Green up arrow for 1 or more places gained, yellow for no change, red down for places lost.
@@ -106,7 +107,8 @@ def build_workbook(database_path, workbook_path):
             if cell.column_letter != "D":
                 cell.alignment = Alignment(horizontal="center")
 
-    add_table_sheet(workbook, "Genres", "AnimeGenres", GENRES_HEADERS, genres, [52, 16, 15, 14])
+    add_table_sheet(workbook, "Genres", "AnimeGenres", GENRES_HEADERS, genres, [52, 16, 16, 12])
+    add_genre_pivot(workbook, genres, "Genres")
 
     workbook_path = Path(workbook_path)
     workbook_path.parent.mkdir(parents=True, exist_ok=True)

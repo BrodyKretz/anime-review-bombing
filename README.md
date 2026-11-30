@@ -40,10 +40,22 @@ For a flagged anime, the votes removed are the lowest-score votes beyond what an
 - Highly rated anime get very few honest low votes, which makes their ratio easy to push up. Some of the flagged anime may have a high ratio for that reason alone.
 - The cut-off of twice the average is a judgment call. A lower cut-off flags more anime.
 
+## How to run it
+
+One command does everything: pulls the data from AniList, loads it into SQLite, runs the analysis SQL, and writes the CSV and the Excel workbook.
+
+```
+python pipeline/run.py
+```
+
+It needs Python with `openpyxl` installed. Each run pulls the current vote counts, so the numbers can shift a little from the findings above.
+
 ## Files
 
+- `pipeline/run.py` runs the whole project in one command.
 - `pipeline/collect.py` pulls the 500 most popular anime from the AniList API.
 - `pipeline/load.py` builds `data/anime.db` from the collected data.
+- `pipeline/build_workbook.py` and `pipeline/pivot.py` build the Excel workbook.
 - `sql/01_schema.sql` creates the six data tables.
 - `sql/02_explore.sql` looks at the vote spread and picks the cut-off.
 - `sql/03_detect.sql` flags the review bombed anime.
@@ -52,10 +64,9 @@ For a flagged anime, the votes removed are the lowest-score votes beyond what an
 - `sql/06_summaries.sql` breaks the results down by genre, studio, year and score.
 - `data/anime.db` is the SQLite database as collected on November 30, 2026.
 - `results/anime_rankings.csv` is the final table of all 500 anime.
-- `pipeline/build_workbook.py` builds the Excel workbook from the database.
-- `results/anime_review_bombing.xlsx` holds the Excel Table of all 500 anime, with arrows on the rank change, and a genre table for the Pivot Table.
+- `results/anime_review_bombing.xlsx` has three sheets: an Excel Table of all 500 anime with arrows on the rank change, a table of every anime and genre, and a Pivot Table counting anime per genre by status.
 
-Run a SQL file with `sqlite3 data/anime.db < sql/03_detect.sql`. Files 03 to 05 build on each other, so run them in order.
+To see the output of one SQL file, run it on its own, for example `sqlite3 -header -column data/anime.db < sql/06_summaries.sql`. Files 03 to 05 build on each other, so run them in order.
 
 ## Tables
 
