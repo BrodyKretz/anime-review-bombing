@@ -152,7 +152,7 @@ def add_genre_pivot(workbook, genre_rows, source_sheet_name):
         sheet.append([genre] + [count or None for count in genre_counts] + [sum(genre_counts)])
     status_totals = [sum(counts.get((genre, status), 0) for genre in genres) for status in statuses]
     sheet.append(["Grand Total"] + status_totals + [sum(status_totals)])
-    sheet.column_dimensions["A"].width = 18
+    sheet.column_dimensions["A"].width = 24
     for column_letter in "BCD":
-        sheet.column_dimensions[column_letter].width = 16
+        sheet.column_dimensions[column_letter].width = 20
     return sheet
