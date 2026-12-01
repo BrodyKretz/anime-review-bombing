@@ -52,7 +52,7 @@ The Pivot Table of anime per genre, split by status:
 
 ## How to run it
 
-One command does everything: pulls the data from AniList, loads it into SQLite, runs the analysis SQL, and writes the CSV and the Excel workbook.
+One command does everything: pulls the data from AniList, loads it into SQLite, runs the analysis SQL, and builds the Excel workbook.
 
 ```
 python pipeline/run.py
@@ -73,7 +73,6 @@ It needs Python with `openpyxl` installed. Each run pulls the current vote count
 - `sql/05_rankings.sql` ranks every anime before and after.
 - `sql/06_summaries.sql` breaks the results down by genre, studio, year and score.
 - `data/anime.db` is the SQLite database as collected on November 30, 2026.
-- `results/anime_rankings.csv` is the final table of all 500 anime.
 - `results/anime_review_bombing.xlsx` has three sheets: an Excel Table of all 500 anime with arrows on the rank change, a table of every anime and genre, and a Pivot Table counting anime per genre by status.
 
 To see the output of one SQL file, run it on its own, for example `sqlite3 -header -column data/anime.db < sql/06_summaries.sql`. Files 03 to 05 build on each other, so run them in order.

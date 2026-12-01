@@ -1,4 +1,3 @@
-import csv
 import sqlite3
 from pathlib import Path
 
@@ -11,7 +10,6 @@ ANALYSIS_SQL_PATHS = [
     Path("sql/04_fair_score.sql"),
     Path("sql/05_rankings.sql"),
 ]
-CSV_PATH = Path("results/anime_rankings.csv")
 
 
 def run_sql_files(database_path, sql_paths):
@@ -25,17 +23,6 @@ def run_sql_files(database_path, sql_paths):
     connection.close()
 
 
-def write_rankings_csv(database_path, csv_path):
-    rows = build_workbook.read_rows(database_path, build_workbook.RANKINGS_QUERY)
-    csv_path = Path(csv_path)
-    csv_path.parent.mkdir(parents=True, exist_ok=True)
-    with csv_path.open("w", newline="") as csv_file:
-        writer = csv.writer(csv_file)
-        writer.writerow(build_workbook.RANKINGS_HEADERS)
-        writer.writerows(rows)
-    return len(rows)
-
-
 def main():
     print("1 of 4: collecting from AniList")
     collect.main()
@@ -43,9 +30,7 @@ def main():
     load.main()
     print("3 of 4: running the analysis SQL")
     run_sql_files(load.DATABASE_PATH, ANALYSIS_SQL_PATHS)
-    print("4 of 4: writing the results")
-    row_count = write_rankings_csv(load.DATABASE_PATH, CSV_PATH)
-    print(f"wrote {row_count} rows to {CSV_PATH}")
+    print("4 of 4: building the Excel workbook")
     build_workbook.main()
 
 
