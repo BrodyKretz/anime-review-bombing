@@ -1,3 +1,5 @@
+This project is meant to showcase SQL. The Python that pulls the data from AniList, loads it into SQLite and builds the Excel workbook was generated with AI, since that part is plumbing and not the point of the project.
+
 # Anime Review Bombing: Finding Fair Scores with SQL
 
 INFO 3401 Portfolio Project 2, Brody Kretz.
