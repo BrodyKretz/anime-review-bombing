@@ -36,16 +36,6 @@ For a flagged anime, the votes removed are the lowest-score votes beyond what an
 - It is more common for recent anime: 10.1% of those from 2020 on are flagged, against 2.4% for 2010 to 2019.
 - Sports is the most affected genre, with 5 of its 17 anime flagged (four Haikyu!! seasons and Hajime no Ippo).
 
-## Excel workbook
-
-The Excel Table of all 500 anime, with arrows on the rank change:
-
-![Rankings table](images/rankings.jpg)
-
-The Pivot Table of anime per genre, split by status:
-
-![Genre Pivot Table](images/genre_pivot.jpg)
-
 ## Limits
 
 - The data has vote counts, not voters, so removed votes are an estimate and no individual reviewer is identified.
