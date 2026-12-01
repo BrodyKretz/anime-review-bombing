@@ -67,15 +67,12 @@ It needs Python with `openpyxl` installed. Each run pulls the current vote count
 - `pipeline/load.py` builds `data/anime.db` from the collected data.
 - `pipeline/build_workbook.py` and `pipeline/pivot.py` build the Excel workbook.
 - `sql/01_schema.sql` creates the six data tables.
-- `sql/02_explore.sql` looks at the vote spread and picks the cut-off.
-- `sql/03_detect.sql` flags the review bombed anime.
-- `sql/04_fair_score.sql` removes the excess votes and recomputes each score.
-- `sql/05_rankings.sql` ranks every anime before and after.
-- `sql/06_summaries.sql` breaks the results down by genre, studio, year and score.
+- `sql/02_analysis.sql` flags the review bombed anime, recomputes each score without the excess votes, and ranks every anime before and after.
+- `sql/03_summaries.sql` breaks the results down by genre, release period and score, and lists the biggest movers.
 - `data/anime.db` is the SQLite database as collected on November 30, 2026.
 - `results/anime_review_bombing.xlsx` has three sheets: an Excel Table of all 500 anime with arrows on the rank change, a table of every anime and genre, and a Pivot Table counting anime per genre by status.
 
-To see the output of one SQL file, run it on its own, for example `sqlite3 -header -column data/anime.db < sql/06_summaries.sql`. Files 03 to 05 build on each other, so run them in order.
+To see the output of one SQL file, run it on its own, for example `sqlite3 -header -column data/anime.db < sql/03_summaries.sql`. Run `02_analysis.sql` before `03_summaries.sql`.
 
 ## Tables
 

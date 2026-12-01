@@ -58,7 +58,7 @@ def read_rows(database_path, query):
     rows = connection.execute(query).fetchall()
     connection.close()
     if not rows:
-        raise ValueError("query returned no rows; run the sql files 03 to 05 first")
+        raise ValueError("query returned no rows; run sql/02_analysis.sql first")
     return rows
 
 

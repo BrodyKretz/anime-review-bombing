@@ -5,21 +5,16 @@ import build_workbook
 import collect
 import load
 
-ANALYSIS_SQL_PATHS = [
-    Path("sql/03_detect.sql"),
-    Path("sql/04_fair_score.sql"),
-    Path("sql/05_rankings.sql"),
-]
+ANALYSIS_SQL_PATH = Path("sql/02_analysis.sql")
 
 
-def run_sql_files(database_path, sql_paths):
-    missing = [str(path) for path in sql_paths if not Path(path).exists()]
-    if missing:
-        raise FileNotFoundError(f"missing sql files: {missing}")
+def run_sql_file(database_path, sql_path):
+    sql_path = Path(sql_path)
+    if not sql_path.exists():
+        raise FileNotFoundError(f"no sql file at {sql_path}")
     connection = sqlite3.connect(database_path)
     with connection:
-        for path in sql_paths:
-            connection.executescript(Path(path).read_text())
+        connection.executescript(sql_path.read_text())
     connection.close()
 
 
@@ -29,7 +24,7 @@ def main():
     print("2 of 4: loading into SQLite")
     load.main()
     print("3 of 4: running the analysis SQL")
-    run_sql_files(load.DATABASE_PATH, ANALYSIS_SQL_PATHS)
+    run_sql_file(load.DATABASE_PATH, ANALYSIS_SQL_PATH)
     print("4 of 4: building the Excel workbook")
     build_workbook.main()
 
